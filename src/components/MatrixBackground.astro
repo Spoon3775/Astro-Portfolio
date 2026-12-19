@@ -56,7 +56,7 @@ const COLUMNS = Array.from({ length: 40 }, (_, i) => {
   /* Each column is a vertical strip of glyphs falling down the screen. */
   .rain-col {
     position: absolute;
-    top: -100%;
+    top: -420px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -64,33 +64,32 @@ const COLUMNS = Array.from({ length: 40 }, (_, i) => {
     font-size: 14px;
     line-height: 1.6;
     animation: fall linear infinite;
-    will-change: transform;
     user-select: none;
   }
 
   @keyframes fall {
     from { transform: translateY(0); }
-    to { transform: translateY(200vh); }
+    to { transform: translateY(calc(100vh + 450px)); }
   }
 
   .glyph {
-    color: rgba(52, 211, 153, 0.14);
+    color: rgba(52, 211, 153, 0.2);
   }
 
   /* The leading character of each column glows subtly without overpowering text. */
   .glyph.head {
-    color: rgba(167, 243, 208, 0.45);
+    color: rgba(167, 243, 208, 0.58);
     text-shadow:
-      0 0 6px rgba(52, 211, 153, 0.45),
+      0 0 6px rgba(52, 211, 153, 0.5),
       0 0 14px rgba(16, 185, 129, 0.25);
   }
 
   /* Trailing fade so the tail of each column dissolves. */
   .rain-col .glyph:nth-child(n + 10) {
-    opacity: 0.5;
+    opacity: 0.55;
   }
   .rain-col .glyph:nth-child(n + 14) {
-    opacity: 0.2;
+    opacity: 0.25;
   }
 
   /* Slow horizontal scanline sweep for CRT flavor. */
@@ -114,14 +113,15 @@ const COLUMNS = Array.from({ length: 40 }, (_, i) => {
     to { top: 110%; }
   }
 
-  /* Darken across the content area so text stays crisp and readable. */
+  /* Gentle edge vignette so text stays crisp without hiding the rain. */
   .fade {
     position: absolute;
     inset: 0;
     background:
-      linear-gradient(to bottom, rgba(2, 6, 23, 0.6), rgba(2, 6, 23, 0.35) 30%, rgba(2, 6, 23, 0.35) 65%, rgba(2, 6, 23, 0.75)),
-      radial-gradient(ellipse 90% 70% at 50% 45%, rgba(2, 6, 23, 0.2) 50%, rgba(2, 6, 23, 0.65) 100%);
+      linear-gradient(to bottom, rgba(2, 6, 23, 0.45), rgba(2, 6, 23, 0.18) 30%, rgba(2, 6, 23, 0.18) 65%, rgba(2, 6, 23, 0.65)),
+      radial-gradient(ellipse 90% 70% at 50% 45%, transparent 55%, rgba(2, 6, 23, 0.55) 100%);
   }
+
   @media (prefers-reduced-motion: reduce) {
     .rain-col { animation-play-state: paused; }
     .scanline { animation: none; opacity: 0; }

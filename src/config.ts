@@ -1,16 +1,15 @@
-// Placeholder site config — replace with your own details.
 export const SITE = {
   title: 'Spoon3775 — Portfolio',
   description:
     'Portfolio of Spoon3775, a software developer, aspiring penetration tester & cyber security geek.',
   name: 'Spoon3775',
-  url: 'https://example.com',
+  url: 'https://spoon3775.dev',
 };
 
 export const SOCIALS = {
   github: 'https://github.com/Spoon3775',
-  linkedin: 'https://www.linkedin.com/in/your-username',
-  email: 'mailto:you@example.com',
+  linkedin: '',
+  email: '',
 };
 
 export type Project = {
@@ -32,29 +31,15 @@ export const PROJECTS: Project[] = [
   {
     title: 'Monty',
     description:
-      'A Discord bot built in python, providing a variety of commands, features and integrations.',
+      'A Discord bot built in Python, providing a variety of commands, features and integrations.',
     tags: ['Python', 'Discord', 'PostgreSQL'],
     github: 'https://github.com/Spoon3775/Monty',
-  },
-  {
-    title: 'Project Three',
-    description:
-      'Coming Soon...',
-    tags: [''],
-    github: '',
-  },
-  {
-    title: 'Project Four',
-    description:
-      'Coming Soon...',
-    tags: [''],
-    github: '',
   },
 ];
 
 export const SKILLS: { category: string; items: string[] }[] = [
-  { category: 'Languages', items: ['C', 'C++', 'C#', 'JavaScript', 'Python', 'Lua', 'PostgreSQL'] },
+  { category: 'Languages', items: ['C', 'C++', 'C#', 'JavaScript', 'Python', 'Lua'] },
   { category: 'Learning', items: ['x86 ASM', 'Java', 'Kotlin'] },
   { category: 'Interests', items: ['Pen-Testing', 'Cyber Security', 'Mobile & Desktop Development'] },
-  { category: 'Tools', items: ['Git', 'Docker', 'GitHub Actions', 'Linux', 'VS Code', 'Visual Studio', 'Android Studio'] },
+  { category: 'Tools', items: ['Git', 'Docker', 'GitHub Actions', 'Linux', 'PostgreSQL', 'VS Code', 'Visual Studio', 'Android Studio'] },
 ];

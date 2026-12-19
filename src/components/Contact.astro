@@ -6,24 +6,23 @@ const socialLinks = [
   { label: 'GitHub', href: SOCIALS.github, icon: 'github' },
   { label: 'LinkedIn', href: SOCIALS.linkedin, icon: 'linkedin' },
   { label: 'Email', href: SOCIALS.email, icon: 'email' },
-];
+].filter((social) => Boolean(social.href));
 ---
 
 <section id="contact" class="mx-auto max-w-5xl px-6 py-24 text-center">
-  <SectionHeading title="Get In Touch" />
+  <SectionHeading number="04." title="Get In Touch" />
   <p class="mx-auto max-w-md text-slate-400">
     I'm always open to discussing new projects, opportunities, or just chatting
-    about tech. Feel free to reach out — my inbox is always open.
+    about tech. Feel free to check out my work or reach out on GitHub.
   </p>
   <a
-    href={SOCIALS.email}
+    href={SOCIALS.email || SOCIALS.github}
+    target={SOCIALS.email ? undefined : '_blank'}
+    rel={SOCIALS.email ? undefined : 'noopener noreferrer'}
     class="mt-8 inline-block rounded-lg bg-emerald-500 px-8 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400"
   >
-    Say hello
+    {SOCIALS.email ? 'Say hello' : 'Find me on GitHub'}
   </a>
-  <ul class="mt-12 flex items-center justify-center gap-6">
-    {
-      socialLinks.map((social) => (
         <li>
           <a
             href={social.href}

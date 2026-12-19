@@ -30,7 +30,9 @@ import SectionHeading from './SectionHeading.astro';
           </div>
 
           <h3 class="text-lg font-semibold text-white group-hover:text-emerald-300">
-            {project.title}
+            <a href={project.github} target="_blank" rel="noopener noreferrer" class="hover:underline">
+              {project.title}
+            </a>
           </h3>
           <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-400">
             {project.description}

@@ -30,7 +30,7 @@ export const PROJECTS: Project[] = [
     tags: ['Python', 'Cryptography', 'CLI', 'Security', 'Tripwire', 'Change-Detection'],
     github: 'https://github.com/Spoon3775/Crypwire',
     featured: true,
-    icon: '/icons/crypwire.svg',
+    icon: '/crypwire.svg',
   },
   {
     title: 'Cade',

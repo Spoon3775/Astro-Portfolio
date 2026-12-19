@@ -18,9 +18,18 @@ export type Project = {
   tags: string[];
   github: string;
   demo?: string;
+  featured?: boolean;
 };
 
 export const PROJECTS: Project[] = [
+  {
+    title: 'Crypwire',
+    description:
+      'A cross-platform Python CLI tool that scans folders, hashes files, and Cryptographically signs snapshots using Ed25519 Keys. Crypwire provides tamper-evident proof of file integrity on Windows, Linux, and macOS.',
+    tags: ['Python', 'Cryptography', 'CLI', 'Security', 'Tripwire', 'Change-Detection'],
+    github: 'https://github.com/Spoon3775/Crypwire',
+    featured: true,
+  },
   {
     title: 'Cade',
     description:

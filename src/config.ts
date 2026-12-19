@@ -19,6 +19,7 @@ export type Project = {
   github: string;
   demo?: string;
   featured?: boolean;
+  icon?: string;
 };
 
 export const PROJECTS: Project[] = [

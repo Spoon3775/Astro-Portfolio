@@ -4,7 +4,7 @@ import SectionHeading from './SectionHeading.astro';
 ---
 
 <section id="skills" class="mx-auto max-w-5xl px-6 py-24">
-  <SectionHeading title="Skills & Tools" />
+  <SectionHeading number="03." title="Skills & Tools" />
   <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
     {
       SKILLS.map((group) => (
@@ -14,9 +14,9 @@ import SectionHeading from './SectionHeading.astro';
           </h3>
           <ul class="space-y-2 text-sm text-slate-300">
             {group.items.map((item) => (
-              <li class="flex items-center gap-2">
-                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400" aria-hidden="true"></span>
-                {item}
+              <li class="flex items-start gap-2">
+                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400" aria-hidden="true"></span>
+                <span>{item}</span>
               </li>
             ))}
           </ul>

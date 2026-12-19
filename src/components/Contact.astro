@@ -23,6 +23,9 @@ const socialLinks = [
   >
     {SOCIALS.email ? 'Say hello' : 'Find me on GitHub'}
   </a>
+  <ul class="mt-12 flex items-center justify-center gap-6">
+    {
+      socialLinks.map((social) => (
         <li>
           <a
             href={social.href}

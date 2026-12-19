@@ -1,7 +1,7 @@
 export const SITE = {
   title: 'Spoon3775 — Portfolio',
   description:
-    'Portfolio of Spoon3775, a software developer, aspiring penetration tester & cyber security geek.',
+    'Portfolio of Spoon3775.',
   name: 'Spoon3775',
   url: 'https://spoon3775.dev',
 };
@@ -49,8 +49,8 @@ export const PROJECTS: Project[] = [
 ];
 
 export const SKILLS: { category: string; items: string[] }[] = [
-  { category: 'Languages', items: ['C', 'C++', 'C#', 'JavaScript', 'Python', 'Lua'] },
-  { category: 'Learning', items: ['x86 ASM', 'Java', 'Kotlin'] },
-  { category: 'Interests', items: ['Pen-Testing', 'Cyber Security', 'Mobile & Desktop Development'] },
-  { category: 'Tools', items: ['Git', 'Docker', 'GitHub Actions', 'Linux', 'PostgreSQL', 'VS Code', 'Visual Studio', 'Android Studio'] },
+  { category: 'Languages', items: ['x86 Assembly', 'C', 'C++', 'C#', 'JavaScript', 'Lua', 'Python'] },
+  { category: 'Learning', items: ['Java', 'Kotlin', 'ARM', ] },
+  { category: 'Interests', items: ['Cryptography', 'Cyber Security', 'Systems & Low-Level Development', 'Scripting', 'Software Development'] },
+  { category: 'Tools & Platforms', items: ['Autopsy', 'Wireshark', 'Docker', 'Linux', 'PostgreSQL'] },
 ];
